@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ewc-data-demo-mcp"
+version = "0.1.0"
+description = "Authenticated MCP server for the EWC synthetic benefits demo"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.30,<2",
+    "PyJWT[crypto]>=2.10,<3",
+]
+
+[tool.setuptools.packages.find]
+include = ["ewc_mcp*"]
