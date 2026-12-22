@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樂活福利網（虛擬示範）</title>
+<meta name="description" content="虛擬員工福利特約商店與優惠示範網站">
+<link rel="canonical" href="https://example.github.io/welfare-demo/">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html">🎁 樂活福利網（虛擬示範）</a>
+  <nav><a href="index.html">所有優惠</a><a href="category/index.html">分類</a><a href="about.html">關於本站</a></nav>
+</div></header>
+<div class="notice">⚠️ 本站所有商店、優惠與內容皆為虛構測試資料，非真實商家。</div>
+<main id="main" class="wrap">
+<section class="hero">
+  <h1>員工專屬特約優惠</h1>
+  <p>全臺 60 家特約商店、60 項福利優惠，依分類、縣市與優惠類型快速找到適合的福利。</p>
+</section>
+<section class="filters" aria-label="搜尋與篩選">
+  <label class="search"><span class="sr">搜尋</span><input id="q" type="search" placeholder="搜尋商店、優惠、地區或關鍵字，例如：咖啡、臺中、兌換" autocomplete="off"></label>
+  <div class="chips" role="group" aria-label="分類"><button type="button" class="chip active" data-chip="">全部</button><button type="button" class="chip" data-chip="food">🍱 餐飲美食</button><button type="button" class="chip" data-chip="cafe">☕ 咖啡烘焙</button><button type="button" class="chip" data-chip="fitness">🏋️ 運動健身</button><button type="button" class="chip" data-chip="travel">🧳 旅遊住宿</button><button type="button" class="chip" data-chip="health">🩺 醫療保健</button><button type="button" class="chip" data-chip="family">🧸 親子教育</button><button type="button" class="chip" data-chip="beauty">💇 美容美髮</button><button type="button" class="chip" data-chip="tech">💻 3C 家電</button><button type="button" class="chip" data-chip="life">🛍️ 生活百貨</button><button type="button" class="chip" data-chip="culture">🎭 文化娛樂</button></div>
+  <div class="row">
+    <label>縣市 <select id="city"><option value="">全部縣市</option><option value="宜蘭縣">宜蘭縣</option><option value="新北市">新北市</option><option value="新竹市">新竹市</option><option value="桃園市">桃園市</option><option value="臺中市">臺中市</option><option value="臺北市">臺北市</option><option value="臺南市">臺南市</option><option value="花蓮縣">花蓮縣</option><option value="高雄市">高雄市</option></select></label>
+    <label>優惠類型 <select id="type"><option value="">全部類型</option><option value="percent">折扣</option><option value="amount">滿額折抵</option><option value="points">點數兌換</option><option value="gift">消費贈品</option></select></label>
+    <label>排序 <select id="sort"><option value="featured">推薦優先</option><option value="ending">即將到期優先</option><option value="name">商店名稱</option></select></label>
+    <label class="check"><input id="hideExpired" type="checkbox" checked> 隱藏已結束</label>
+  </div>
+  <p id="count" class="muted" aria-live="polite"></p>
+</section>
+<section id="grid" class="grid">
+<article class="card" data-cat="food" data-city="臺北市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="稻禾小館" data-id="O001"
+  data-search="稻禾小館 信義區店 員工專屬 9 折 出示員工福利憑證，內用與外帶享 9 折優惠。 臺北市 信義區 餐飲美食 聚餐 午餐 外帶 臺北市 折扣">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O001.html">員工專屬 9 折</a></h3>
+  <p class="merchant">稻禾小館・信義區店</p>
+  <p class="muted">📍 臺北市信義區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="food" data-city="新竹市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="青葉定食屋" data-id="O002"
+  data-search="青葉定食屋 東區店 滿 500 折 50 單筆消費滿 NT$500，現折 NT$50（內用與外帶）。 新竹市 東區 餐飲美食 聚餐 午餐 外帶 新竹市 滿額折抵">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O002.html">滿 500 折 50</a></h3>
+  <p class="merchant">青葉定食屋・東區店</p>
+  <p class="muted">📍 新竹市東區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="food" data-city="花蓮縣" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="港邊海鮮食堂" data-id="O003"
+  data-search="港邊海鮮食堂 花蓮市店 500 點兌換雙人主廚套餐 使用福利點數 500 點，即可兌換雙人主廚套餐。 花蓮縣 花蓮市 餐飲美食 聚餐 午餐 外帶 花蓮縣 點數兌換">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O003.html">500 點兌換雙人主廚套餐</a></h3>
+  <p class="merchant">港邊海鮮食堂・花蓮市店</p>
+  <p class="muted">📍 花蓮縣花蓮市　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="food" data-city="桃園市" data-type="gift"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="山城牛肉麵" data-id="O004"
+  data-search="山城牛肉麵 中壢區店 消費滿 1,000 送招牌小菜一份 單筆消費滿 NT$1,000，加贈招牌小菜一份，數量有限送完為止。 桃園市 中壢區 餐飲美食 聚餐 午餐 外帶 桃園市 消費贈品">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O004.html">消費滿 1,000 送招牌小菜一份</a></h3>
+  <p class="merchant">山城牛肉麵・中壢區店</p>
+  <p class="muted">📍 桃園市中壢區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="food" data-city="宜蘭縣" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="晴川素食坊" data-id="O005"
+  data-search="晴川素食坊 礁溪鄉店 員工專屬 85 折 出示員工福利憑證，內用與外帶享 85 折優惠。 宜蘭縣 礁溪鄉 餐飲美食 聚餐 午餐 外帶 宜蘭縣 折扣">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O005.html">員工專屬 85 折</a></h3>
+  <p class="merchant">晴川素食坊・礁溪鄉店</p>
+  <p class="muted">📍 宜蘭縣礁溪鄉　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="food" data-city="桃園市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="好伙伴便當" data-id="O006"
+  data-search="好伙伴便當 桃園區店 滿 1,500 折 150 單筆消費滿 NT$1,500，現折 NT$150（內用與外帶）。 桃園市 桃園區 餐飲美食 聚餐 午餐 外帶 桃園市 滿額折抵">
+  <div class="card-top"><span class="pill">🍱 餐飲美食</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O006.html">滿 1,500 折 150</a></h3>
+  <p class="merchant">好伙伴便當・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="cafe" data-city="新竹市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="晨曦咖啡實驗所" data-id="O007"
+  data-search="晨曦咖啡實驗所 東區店 2,000 點兌換精品咖啡＋甜點組 使用福利點數 2,000 點，即可兌換精品咖啡＋甜點組。 新竹市 東區 咖啡烘焙 下午茶 甜點 咖啡 新竹市 點數兌換">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O007.html">2,000 點兌換精品咖啡＋甜點組</a></h3>
+  <p class="merchant">晨曦咖啡實驗所・東區店</p>
+  <p class="muted">📍 新竹市東區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="cafe" data-city="花蓮縣" data-type="gift"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="1" data-name="木匠烘焙坊" data-id="O008"
+  data-search="木匠烘焙坊 花蓮市店 消費滿 500 送手工餅乾一包 單筆消費滿 NT$500，加贈手工餅乾一包，數量有限送完為止。 花蓮縣 花蓮市 咖啡烘焙 下午茶 甜點 咖啡 花蓮縣 消費贈品">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O008.html">消費滿 500 送手工餅乾一包</a></h3>
+  <p class="merchant">木匠烘焙坊・花蓮市店</p>
+  <p class="muted">📍 花蓮縣花蓮市　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="cafe" data-city="桃園市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="雲朵甜點室" data-id="O009"
+  data-search="雲朵甜點室 中壢區店 員工專屬 88 折 出示員工福利憑證，門市現場消費享 88 折優惠。 桃園市 中壢區 咖啡烘焙 下午茶 甜點 咖啡 桃園市 折扣">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O009.html">員工專屬 88 折</a></h3>
+  <p class="merchant">雲朵甜點室・中壢區店</p>
+  <p class="muted">📍 桃園市中壢區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="cafe" data-city="宜蘭縣" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="午後豆行" data-id="O010"
+  data-search="午後豆行 礁溪鄉店 滿 800 折 160 單筆消費滿 NT$800，現折 NT$160（門市現場消費）。 宜蘭縣 礁溪鄉 咖啡烘焙 下午茶 甜點 咖啡 宜蘭縣 滿額折抵">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O010.html">滿 800 折 160</a></h3>
+  <p class="merchant">午後豆行・礁溪鄉店</p>
+  <p class="muted">📍 宜蘭縣礁溪鄉　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="cafe" data-city="桃園市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="麥香手作麵包" data-id="O011"
+  data-search="麥香手作麵包 桃園區店 300 點兌換精品咖啡＋甜點組 使用福利點數 300 點，即可兌換精品咖啡＋甜點組。 桃園市 桃園區 咖啡烘焙 下午茶 甜點 咖啡 桃園市 點數兌換">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O011.html">300 點兌換精品咖啡＋甜點組</a></h3>
+  <p class="merchant">麥香手作麵包・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="cafe" data-city="高雄市" data-type="gift"
+  data-from="2026-03-01" data-to="2026-11-30" data-featured="0" data-name="綠意茶飲研究室" data-id="O012"
+  data-search="綠意茶飲研究室 苓雅區店 消費滿 800 送手工餅乾一包 單筆消費滿 NT$800，加贈手工餅乾一包，數量有限送完為止。 高雄市 苓雅區 咖啡烘焙 下午茶 甜點 咖啡 高雄市 消費贈品">
+  <div class="card-top"><span class="pill">☕ 咖啡烘焙</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O012.html">消費滿 800 送手工餅乾一包</a></h3>
+  <p class="merchant">綠意茶飲研究室・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-03-01 ～ 2026-11-30</p>
+</article>
+<article class="card" data-cat="fitness" data-city="花蓮縣" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="動力健身俱樂部" data-id="O013"
+  data-search="動力健身俱樂部 花蓮市店 員工專屬 85 折 出示員工福利憑證，課程與會籍享 85 折優惠。 花蓮縣 花蓮市 運動健身 健身 課程 健康 花蓮縣 折扣">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O013.html">員工專屬 85 折</a></h3>
+  <p class="merchant">動力健身俱樂部・花蓮市店</p>
+  <p class="muted">📍 花蓮縣花蓮市　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="fitness" data-city="桃園市" data-type="amount"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="森呼吸瑜珈" data-id="O014"
+  data-search="森呼吸瑜珈 中壢區店 滿 2,000 折 300 單筆消費滿 NT$2,000，現折 NT$300（課程與會籍）。 桃園市 中壢區 運動健身 健身 課程 健康 桃園市 滿額折抵">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O014.html">滿 2,000 折 300</a></h3>
+  <p class="merchant">森呼吸瑜珈・中壢區店</p>
+  <p class="muted">📍 桃園市中壢區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="fitness" data-city="宜蘭縣" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="浪花游泳學苑" data-id="O015"
+  data-search="浪花游泳學苑 礁溪鄉店 1,200 點兌換單次體驗課程 使用福利點數 1,200 點，即可兌換單次體驗課程。 宜蘭縣 礁溪鄉 運動健身 健身 課程 健康 宜蘭縣 點數兌換">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O015.html">1,200 點兌換單次體驗課程</a></h3>
+  <p class="merchant">浪花游泳學苑・礁溪鄉店</p>
+  <p class="muted">📍 宜蘭縣礁溪鄉　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="fitness" data-city="桃園市" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="攀岩實驗室" data-id="O016"
+  data-search="攀岩實驗室 桃園區店 消費滿 300 送運動毛巾一條 單筆消費滿 NT$300，加贈運動毛巾一條，數量有限送完為止。 桃園市 桃園區 運動健身 健身 課程 健康 桃園市 消費贈品">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O016.html">消費滿 300 送運動毛巾一條</a></h3>
+  <p class="merchant">攀岩實驗室・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="fitness" data-city="高雄市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="單車驛站" data-id="O017"
+  data-search="單車驛站 苓雅區店 員工專屬 9 折 出示員工福利憑證，課程與會籍享 9 折優惠。 高雄市 苓雅區 運動健身 健身 課程 健康 高雄市 折扣">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O017.html">員工專屬 9 折</a></h3>
+  <p class="merchant">單車驛站・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="fitness" data-city="新北市" data-type="amount"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="0" data-name="羽球運動館" data-id="O018"
+  data-search="羽球運動館 新店區店 滿 1,500 折 150 單筆消費滿 NT$1,500，現折 NT$150（課程與會籍）。 新北市 新店區 運動健身 健身 課程 健康 新北市 滿額折抵">
+  <div class="card-top"><span class="pill">🏋️ 運動健身</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O018.html">滿 1,500 折 150</a></h3>
+  <p class="merchant">羽球運動館・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="travel" data-city="桃園市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="海岸線度假旅店" data-id="O019"
+  data-search="海岸線度假旅店 中壢區店 300 點兌換平日雙人住宿券 使用福利點數 300 點，即可兌換平日雙人住宿券。 桃園市 中壢區 旅遊住宿 住宿 旅遊 假期 桃園市 點數兌換">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O019.html">300 點兌換平日雙人住宿券</a></h3>
+  <p class="merchant">海岸線度假旅店・中壢區店</p>
+  <p class="muted">📍 桃園市中壢區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="travel" data-city="宜蘭縣" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="山嵐溫泉會館" data-id="O020"
+  data-search="山嵐溫泉會館 礁溪鄉店 消費滿 500 送雙人早餐 單筆消費滿 NT$500，加贈雙人早餐，數量有限送完為止。 宜蘭縣 礁溪鄉 旅遊住宿 住宿 旅遊 假期 宜蘭縣 消費贈品">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O020.html">消費滿 500 送雙人早餐</a></h3>
+  <p class="merchant">山嵐溫泉會館・礁溪鄉店</p>
+  <p class="muted">📍 宜蘭縣礁溪鄉　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="travel" data-city="桃園市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="城市漫遊商旅" data-id="O021"
+  data-search="城市漫遊商旅 桃園區店 員工專屬 9 折 出示員工福利憑證，平日住宿與行程享 9 折優惠。 桃園市 桃園區 旅遊住宿 住宿 旅遊 假期 桃園市 折扣">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O021.html">員工專屬 9 折</a></h3>
+  <p class="merchant">城市漫遊商旅・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="travel" data-city="高雄市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="星空露營區" data-id="O022"
+  data-search="星空露營區 苓雅區店 滿 2,000 折 400 單筆消費滿 NT$2,000，現折 NT$400（平日住宿與行程）。 高雄市 苓雅區 旅遊住宿 住宿 旅遊 假期 高雄市 滿額折抵">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O022.html">滿 2,000 折 400</a></h3>
+  <p class="merchant">星空露營區・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="travel" data-city="新北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="島嶼旅行社" data-id="O023"
+  data-search="島嶼旅行社 新店區店 1,500 點兌換平日雙人住宿券 使用福利點數 1,500 點，即可兌換平日雙人住宿券。 新北市 新店區 旅遊住宿 住宿 旅遊 假期 新北市 點數兌換">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O023.html">1,500 點兌換平日雙人住宿券</a></h3>
+  <p class="merchant">島嶼旅行社・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="travel" data-city="高雄市" data-type="gift"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="老街時光民宿" data-id="O024"
+  data-search="老街時光民宿 前鎮區店 消費滿 500 送雙人早餐 單筆消費滿 NT$500，加贈雙人早餐，數量有限送完為止。 高雄市 前鎮區 旅遊住宿 住宿 旅遊 假期 高雄市 消費贈品">
+  <div class="card-top"><span class="pill">🧳 旅遊住宿</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O024.html">消費滿 500 送雙人早餐</a></h3>
+  <p class="merchant">老街時光民宿・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="health" data-city="宜蘭縣" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="安心牙醫診所" data-id="O025"
+  data-search="安心牙醫診所 礁溪鄉店 員工專屬 8 折 出示員工福利憑證，自費項目享 8 折優惠。 宜蘭縣 礁溪鄉 醫療保健 健康 檢查 保健 宜蘭縣 折扣">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O025.html">員工專屬 8 折</a></h3>
+  <p class="merchant">安心牙醫診所・礁溪鄉店</p>
+  <p class="muted">📍 宜蘭縣礁溪鄉　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="health" data-city="桃園市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="明亮眼鏡行" data-id="O026"
+  data-search="明亮眼鏡行 桃園區店 滿 500 折 70 單筆消費滿 NT$500，現折 NT$70（自費項目）。 桃園市 桃園區 醫療保健 健康 檢查 保健 桃園市 滿額折抵">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O026.html">滿 500 折 70</a></h3>
+  <p class="merchant">明亮眼鏡行・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="health" data-city="高雄市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="康健物理治療所" data-id="O027"
+  data-search="康健物理治療所 苓雅區店 1,500 點兌換基礎健康檢查 使用福利點數 1,500 點，即可兌換基礎健康檢查。 高雄市 苓雅區 醫療保健 健康 檢查 保健 高雄市 點數兌換">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O027.html">1,500 點兌換基礎健康檢查</a></h3>
+  <p class="merchant">康健物理治療所・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="health" data-city="新北市" data-type="gift"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="0" data-name="好眠寢具館" data-id="O028"
+  data-search="好眠寢具館 新店區店 消費滿 500 送清潔保養組 單筆消費滿 NT$500，加贈清潔保養組，數量有限送完為止。 新北市 新店區 醫療保健 健康 檢查 保健 新北市 消費贈品">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O028.html">消費滿 500 送清潔保養組</a></h3>
+  <p class="merchant">好眠寢具館・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="health" data-city="高雄市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="青松中醫診所" data-id="O029"
+  data-search="青松中醫診所 前鎮區店 員工專屬 85 折 出示員工福利憑證，自費項目享 85 折優惠。 高雄市 前鎮區 醫療保健 健康 檢查 保健 高雄市 折扣">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O029.html">員工專屬 85 折</a></h3>
+  <p class="merchant">青松中醫診所・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="health" data-city="新北市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="樂活健檢中心" data-id="O030"
+  data-search="樂活健檢中心 板橋區店 滿 800 折 120 單筆消費滿 NT$800，現折 NT$120（自費項目）。 新北市 板橋區 醫療保健 健康 檢查 保健 新北市 滿額折抵">
+  <div class="card-top"><span class="pill">🩺 醫療保健</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O030.html">滿 800 折 120</a></h3>
+  <p class="merchant">樂活健檢中心・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="family" data-city="桃園市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="小樹親子館" data-id="O031"
+  data-search="小樹親子館 桃園區店 800 點兌換親子體驗課一堂 使用福利點數 800 點，即可兌換親子體驗課一堂。 桃園市 桃園區 親子教育 親子 課程 兒童 桃園市 點數兌換">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O031.html">800 點兌換親子體驗課一堂</a></h3>
+  <p class="merchant">小樹親子館・桃園區店</p>
+  <p class="muted">📍 桃園市桃園區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="family" data-city="高雄市" data-type="gift"
+  data-from="2026-03-01" data-to="2026-11-30" data-featured="0" data-name="彩虹美語學苑" data-id="O032"
+  data-search="彩虹美語學苑 苓雅區店 消費滿 800 送兒童繪本一本 單筆消費滿 NT$800，加贈兒童繪本一本，數量有限送完為止。 高雄市 苓雅區 親子教育 親子 課程 兒童 高雄市 消費贈品">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O032.html">消費滿 800 送兒童繪本一本</a></h3>
+  <p class="merchant">彩虹美語學苑・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-03-01 ～ 2026-11-30</p>
+</article>
+<article class="card" data-cat="family" data-city="新北市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="積木科學教室" data-id="O033"
+  data-search="積木科學教室 新店區店 員工專屬 9 折 出示員工福利憑證，課程與門票享 9 折優惠。 新北市 新店區 親子教育 親子 課程 兒童 新北市 折扣">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O033.html">員工專屬 9 折</a></h3>
+  <p class="merchant">積木科學教室・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="family" data-city="高雄市" data-type="amount"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="童趣才藝中心" data-id="O034"
+  data-search="童趣才藝中心 前鎮區店 滿 500 折 100 單筆消費滿 NT$500，現折 NT$100（課程與門票）。 高雄市 前鎮區 親子教育 親子 課程 兒童 高雄市 滿額折抵">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O034.html">滿 500 折 100</a></h3>
+  <p class="merchant">童趣才藝中心・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="family" data-city="新北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="繪本森林書屋" data-id="O035"
+  data-search="繪本森林書屋 板橋區店 800 點兌換親子體驗課一堂 使用福利點數 800 點，即可兌換親子體驗課一堂。 新北市 板橋區 親子教育 親子 課程 兒童 新北市 點數兌換">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O035.html">800 點兌換親子體驗課一堂</a></h3>
+  <p class="merchant">繪本森林書屋・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="family" data-city="臺南市" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="小小廚師烹飪教室" data-id="O036"
+  data-search="小小廚師烹飪教室 中西區店 消費滿 1,000 送兒童繪本一本 單筆消費滿 NT$1,000，加贈兒童繪本一本，數量有限送完為止。 臺南市 中西區 親子教育 親子 課程 兒童 臺南市 消費贈品">
+  <div class="card-top"><span class="pill">🧸 親子教育</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O036.html">消費滿 1,000 送兒童繪本一本</a></h3>
+  <p class="merchant">小小廚師烹飪教室・中西區店</p>
+  <p class="muted">📍 臺南市中西區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="beauty" data-city="高雄市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="髮絲工作室" data-id="O037"
+  data-search="髮絲工作室 苓雅區店 員工專屬 88 折 出示員工福利憑證，門市服務項目享 88 折優惠。 高雄市 苓雅區 美容美髮 美髮 保養 放鬆 高雄市 折扣">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O037.html">員工專屬 88 折</a></h3>
+  <p class="merchant">髮絲工作室・苓雅區店</p>
+  <p class="muted">📍 高雄市苓雅區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="beauty" data-city="新北市" data-type="amount"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="0" data-name="清顏美容坊" data-id="O038"
+  data-search="清顏美容坊 新店區店 滿 800 折 80 單筆消費滿 NT$800，現折 NT$80（門市服務項目）。 新北市 新店區 美容美髮 美髮 保養 放鬆 新北市 滿額折抵">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O038.html">滿 800 折 80</a></h3>
+  <p class="merchant">清顏美容坊・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="beauty" data-city="高雄市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="指尖藝術美甲" data-id="O039"
+  data-search="指尖藝術美甲 前鎮區店 300 點兌換精緻剪髮服務 使用福利點數 300 點，即可兌換精緻剪髮服務。 高雄市 前鎮區 美容美髮 美髮 保養 放鬆 高雄市 點數兌換">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O039.html">300 點兌換精緻剪髮服務</a></h3>
+  <p class="merchant">指尖藝術美甲・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="beauty" data-city="新北市" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="舒壓按摩會館" data-id="O040"
+  data-search="舒壓按摩會館 板橋區店 消費滿 300 送護髮療程一次 單筆消費滿 NT$300，加贈護髮療程一次，數量有限送完為止。 新北市 板橋區 美容美髮 美髮 保養 放鬆 新北市 消費贈品">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O040.html">消費滿 300 送護髮療程一次</a></h3>
+  <p class="merchant">舒壓按摩會館・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="beauty" data-city="臺南市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="型男理髮廳" data-id="O041"
+  data-search="型男理髮廳 中西區店 員工專屬 8 折 出示員工福利憑證，門市服務項目享 8 折優惠。 臺南市 中西區 美容美髮 美髮 保養 放鬆 臺南市 折扣">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O041.html">員工專屬 8 折</a></h3>
+  <p class="merchant">型男理髮廳・中西區店</p>
+  <p class="muted">📍 臺南市中西區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="beauty" data-city="臺北市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="香氛精油小舖" data-id="O042"
+  data-search="香氛精油小舖 內湖區店 滿 1,000 折 200 單筆消費滿 NT$1,000，現折 NT$200（門市服務項目）。 臺北市 內湖區 美容美髮 美髮 保養 放鬆 臺北市 滿額折抵">
+  <div class="card-top"><span class="pill">💇 美容美髮</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O042.html">滿 1,000 折 200</a></h3>
+  <p class="merchant">香氛精油小舖・內湖區店</p>
+  <p class="muted">📍 臺北市內湖區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="tech" data-city="新北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="數位生活館" data-id="O043"
+  data-search="數位生活館 新店區店 500 點兌換手機螢幕保護貼施工 使用福利點數 500 點，即可兌換手機螢幕保護貼施工。 新北市 新店區 3C 家電 3C 維修 家電 新北市 點數兌換">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O043.html">500 點兌換手機螢幕保護貼施工</a></h3>
+  <p class="merchant">數位生活館・新店區店</p>
+  <p class="muted">📍 新北市新店區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="tech" data-city="高雄市" data-type="gift"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="快修手機站" data-id="O044"
+  data-search="快修手機站 前鎮區店 消費滿 800 送原廠充電線一條 單筆消費滿 NT$800，加贈原廠充電線一條，數量有限送完為止。 高雄市 前鎮區 3C 家電 3C 維修 家電 高雄市 消費贈品">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O044.html">消費滿 800 送原廠充電線一條</a></h3>
+  <p class="merchant">快修手機站・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="tech" data-city="新北市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="智慧家電廣場" data-id="O045"
+  data-search="智慧家電廣場 板橋區店 員工專屬 8 折 出示員工福利憑證，門市商品與維修享 8 折優惠。 新北市 板橋區 3C 家電 3C 維修 家電 新北市 折扣">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O045.html">員工專屬 8 折</a></h3>
+  <p class="merchant">智慧家電廣場・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="tech" data-city="臺南市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="影音設備行" data-id="O046"
+  data-search="影音設備行 中西區店 滿 2,000 折 300 單筆消費滿 NT$2,000，現折 NT$300（門市商品與維修）。 臺南市 中西區 3C 家電 3C 維修 家電 臺南市 滿額折抵">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O046.html">滿 2,000 折 300</a></h3>
+  <p class="merchant">影音設備行・中西區店</p>
+  <p class="muted">📍 臺南市中西區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="tech" data-city="臺北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="電腦達人工坊" data-id="O047"
+  data-search="電腦達人工坊 內湖區店 800 點兌換手機螢幕保護貼施工 使用福利點數 800 點，即可兌換手機螢幕保護貼施工。 臺北市 內湖區 3C 家電 3C 維修 家電 臺北市 點數兌換">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O047.html">800 點兌換手機螢幕保護貼施工</a></h3>
+  <p class="merchant">電腦達人工坊・內湖區店</p>
+  <p class="muted">📍 臺北市內湖區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="tech" data-city="臺南市" data-type="gift"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="0" data-name="光點攝影器材" data-id="O048"
+  data-search="光點攝影器材 東區店 消費滿 800 送原廠充電線一條 單筆消費滿 NT$800，加贈原廠充電線一條，數量有限送完為止。 臺南市 東區 3C 家電 3C 維修 家電 臺南市 消費贈品">
+  <div class="card-top"><span class="pill">💻 3C 家電</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O048.html">消費滿 800 送原廠充電線一條</a></h3>
+  <p class="merchant">光點攝影器材・東區店</p>
+  <p class="muted">📍 臺南市東區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="life" data-city="高雄市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="好物生活百貨" data-id="O049"
+  data-search="好物生活百貨 前鎮區店 員工專屬 9 折 出示員工福利憑證，門市商品享 9 折優惠。 高雄市 前鎮區 生活百貨 生活 選物 居家 高雄市 折扣">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O049.html">員工專屬 9 折</a></h3>
+  <p class="merchant">好物生活百貨・前鎮區店</p>
+  <p class="muted">📍 高雄市前鎮區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="life" data-city="新北市" data-type="amount"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="綠手指花藝" data-id="O050"
+  data-search="綠手指花藝 板橋區店 滿 1,000 折 150 單筆消費滿 NT$1,000，現折 NT$150（門市商品）。 新北市 板橋區 生活百貨 生活 選物 居家 新北市 滿額折抵">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O050.html">滿 1,000 折 150</a></h3>
+  <p class="merchant">綠手指花藝・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="life" data-city="臺南市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="木作家具行" data-id="O051"
+  data-search="木作家具行 中西區店 1,200 點兌換生活選物禮盒 使用福利點數 1,200 點，即可兌換生活選物禮盒。 臺南市 中西區 生活百貨 生活 選物 居家 臺南市 點數兌換">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O051.html">1,200 點兌換生活選物禮盒</a></h3>
+  <p class="merchant">木作家具行・中西區店</p>
+  <p class="muted">📍 臺南市中西區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="life" data-city="臺北市" data-type="gift"
+  data-from="2026-03-01" data-to="2026-11-30" data-featured="0" data-name="毛孩寵物用品" data-id="O052"
+  data-search="毛孩寵物用品 內湖區店 消費滿 500 送環保購物袋 單筆消費滿 NT$500，加贈環保購物袋，數量有限送完為止。 臺北市 內湖區 生活百貨 生活 選物 居家 臺北市 消費贈品">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O052.html">消費滿 500 送環保購物袋</a></h3>
+  <p class="merchant">毛孩寵物用品・內湖區店</p>
+  <p class="muted">📍 臺北市內湖區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-03-01 ～ 2026-11-30</p>
+</article>
+<article class="card" data-cat="life" data-city="臺南市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="書香文具店" data-id="O053"
+  data-search="書香文具店 東區店 員工專屬 85 折 出示員工福利憑證，門市商品享 85 折優惠。 臺南市 東區 生活百貨 生活 選物 居家 臺南市 折扣">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O053.html">員工專屬 85 折</a></h3>
+  <p class="merchant">書香文具店・東區店</p>
+  <p class="muted">📍 臺南市東區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="life" data-city="臺北市" data-type="amount"
+  data-from="2027-01-01" data-to="2027-12-31" data-featured="0" data-name="乾淨洗衣坊" data-id="O054"
+  data-search="乾淨洗衣坊 中山區店 滿 1,000 折 200 單筆消費滿 NT$1,000，現折 NT$200（門市商品）。 臺北市 中山區 生活百貨 生活 選物 居家 臺北市 滿額折抵">
+  <div class="card-top"><span class="pill">🛍️ 生活百貨</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O054.html">滿 1,000 折 200</a></h3>
+  <p class="merchant">乾淨洗衣坊・中山區店</p>
+  <p class="muted">📍 臺北市中山區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2027-01-01 ～ 2027-12-31</p>
+</article>
+<article class="card" data-cat="culture" data-city="新北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="光影電影院" data-id="O055"
+  data-search="光影電影院 板橋區店 800 點兌換雙人電影/展演票 使用福利點數 800 點，即可兌換雙人電影/展演票。 新北市 板橋區 文化娛樂 休閒 展演 週末 新北市 點數兌換">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O055.html">800 點兌換雙人電影/展演票</a></h3>
+  <p class="merchant">光影電影院・板橋區店</p>
+  <p class="muted">📍 新北市板橋區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="culture" data-city="臺南市" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="藍調音樂展演" data-id="O056"
+  data-search="藍調音樂展演 中西區店 消費滿 300 送爆米花或飲品一份 單筆消費滿 NT$300，加贈爆米花或飲品一份，數量有限送完為止。 臺南市 中西區 文化娛樂 休閒 展演 週末 臺南市 消費贈品">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O056.html">消費滿 300 送爆米花或飲品一份</a></h3>
+  <p class="merchant">藍調音樂展演・中西區店</p>
+  <p class="muted">📍 臺南市中西區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="culture" data-city="臺北市" data-type="percent"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="1" data-name="手作陶藝教室" data-id="O057"
+  data-search="手作陶藝教室 內湖區店 員工專屬 9 折 出示員工福利憑證，票券與體驗活動享 9 折優惠。 臺北市 內湖區 文化娛樂 休閒 展演 週末 臺北市 折扣">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O057.html">員工專屬 9 折</a></h3>
+  <p class="merchant">手作陶藝教室・內湖區店</p>
+  <p class="muted">📍 臺北市內湖區　🏷️ 折扣</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="culture" data-city="臺南市" data-type="amount"
+  data-from="2026-01-01" data-to="2026-12-31" data-featured="0" data-name="劇場之夜" data-id="O058"
+  data-search="劇場之夜 東區店 滿 2,000 折 400 單筆消費滿 NT$2,000，現折 NT$400（票券與體驗活動）。 臺南市 東區 文化娛樂 休閒 展演 週末 臺南市 滿額折抵">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O058.html">滿 2,000 折 400</a></h3>
+  <p class="merchant">劇場之夜・東區店</p>
+  <p class="muted">📍 臺南市東區　🏷️ 滿額折抵</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2026-12-31</p>
+</article>
+<article class="card" data-cat="culture" data-city="臺北市" data-type="points"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="桌遊基地" data-id="O059"
+  data-search="桌遊基地 中山區店 2,000 點兌換雙人電影/展演票 使用福利點數 2,000 點，即可兌換雙人電影/展演票。 臺北市 中山區 文化娛樂 休閒 展演 週末 臺北市 點數兌換">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O059.html">2,000 點兌換雙人電影/展演票</a></h3>
+  <p class="merchant">桌遊基地・中山區店</p>
+  <p class="muted">📍 臺北市中山區　🏷️ 點數兌換</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+<article class="card" data-cat="culture" data-city="臺中市" data-type="gift"
+  data-from="2026-01-01" data-to="2027-06-30" data-featured="0" data-name="星空天文館" data-id="O060"
+  data-search="星空天文館 北區店 消費滿 800 送爆米花或飲品一份 單筆消費滿 NT$800，加贈爆米花或飲品一份，數量有限送完為止。 臺中市 北區 文化娛樂 休閒 展演 週末 臺中市 消費贈品">
+  <div class="card-top"><span class="pill">🎭 文化娛樂</span><span class="status" data-status></span></div>
+  <h3><a href="offers/O060.html">消費滿 800 送爆米花或飲品一份</a></h3>
+  <p class="merchant">星空天文館・北區店</p>
+  <p class="muted">📍 臺中市北區　🏷️ 消費贈品</p>
+  <p class="muted small">有效期間 2026-01-01 ～ 2027-06-30</p>
+</article>
+</section>
+<p id="empty" class="empty" hidden>找不到符合條件的優惠，請調整關鍵字或篩選條件。</p>
+</main>
+<footer class="footer"><div class="wrap">© 2026 樂活福利網（虛擬示範）・示範用途・公開福利資料 <a href="data/offers.json">JSON</a> / <a href="data/offers.csv">CSV</a></div></footer>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

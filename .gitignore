@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 若改用真實個人資料，請取消下一行註解，避免個資進入版控：
+# data/private/

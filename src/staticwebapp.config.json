@@ -1,0 +1,15 @@
+{
+  "trailingSlash": "auto",
+  "routes": [
+    { "route": "/private/*", "statusCode": 404 },
+    { "route": "/data/*", "headers": { "Cache-Control": "public, max-age=300" } },
+    { "route": "/assets/*", "headers": { "Cache-Control": "public, max-age=86400" } }
+  ],
+  "responseOverrides": { "404": { "rewrite": "/404.html", "statusCode": 404 } },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Content-Security-Policy": "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; frame-ancestors 'none'"
+  },
+  "mimeTypes": { ".json": "application/json", ".csv": "text/csv; charset=utf-8", ".xml": "application/xml" }
+}

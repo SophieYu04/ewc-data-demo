@@ -1,0 +1,11 @@
+﻿employee_id,name,email,department,grade,birthday_mmdd,points_balance,points_expiring_30d,next_expiry_date,next_expiry_points
+EMP0001,陳怡君,employee01@example.com,行銷部,B,03-14,7870,5870,2026-12-31,5870
+EMP0002,林志豪,employee02@example.com,業務部,C,07-02,9780,7780,2026-12-31,7780
+EMP0003,黃雅婷,employee03@example.com,人資部,A,11-23,6830,3830,2026-12-31,3830
+EMP0004,張家豪,employee04@example.com,資訊部,B,02-08,7120,6120,2026-12-31,6120
+EMP0005,李佳穎,employee05@example.com,財務部,A,05-30,7430,5430,2026-12-31,5430
+EMP0006,王俊傑,employee06@example.com,研發部,C,09-17,7820,5320,2026-12-31,5320
+EMP0007,吳淑芬,employee07@example.com,客服部,A,12-05,6510,3510,2026-12-31,3510
+EMP0008,劉冠廷,employee08@example.com,研發部,B,06-11,4680,3180,2026-12-31,3180
+EMP0009,蔡宜庭,employee09@example.com,行銷部,B,08-26,9310,6810,2026-12-31,6810
+EMP0010,楊承恩,employee10@example.com,業務部,A,04-19,4550,2550,2026-12-31,2550

@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "generated_for": "2026-12-21",
+    "seed": 20261221,
+    "disclaimer": "本資料全部為虛構測試資料，商店名稱、地址、電話與人員皆非真實。"
+  },
+  "categories": [
+    {
+      "slug": "food",
+      "name": "餐飲美食",
+      "icon": "🍱"
+    },
+    {
+      "slug": "cafe",
+      "name": "咖啡烘焙",
+      "icon": "☕"
+    },
+    {
+      "slug": "fitness",
+      "name": "運動健身",
+      "icon": "🏋️"
+    },
+    {
+      "slug": "travel",
+      "name": "旅遊住宿",
+      "icon": "🧳"
+    },
+    {
+      "slug": "health",
+      "name": "醫療保健",
+      "icon": "🩺"
+    },
+    {
+      "slug": "family",
+      "name": "親子教育",
+      "icon": "🧸"
+    },
+    {
+      "slug": "beauty",
+      "name": "美容美髮",
+      "icon": "💇"
+    },
+    {
+      "slug": "tech",
+      "name": "3C 家電",
+      "icon": "💻"
+    },
+    {
+      "slug": "life",
+      "name": "生活百貨",
+      "icon": "🛍️"
+    },
+    {
+      "slug": "culture",
+      "name": "文化娛樂",
+      "icon": "🎭"
+    }
+  ]
+}

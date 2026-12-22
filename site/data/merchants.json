@@ -1,0 +1,1149 @@
+{
+  "meta": {
+    "generated_for": "2026-12-21",
+    "seed": 20261221,
+    "disclaimer": "本資料全部為虛構測試資料，商店名稱、地址、電話與人員皆非真實。"
+  },
+  "merchants": [
+    {
+      "merchant_id": "M001",
+      "name": "稻禾小館",
+      "branch": "信義區店",
+      "category": "food",
+      "city": "臺北市",
+      "district": "信義區",
+      "address": "臺北市信義區福利示範路25號",
+      "phone": "02-0000-2159",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m001",
+      "description": "稻禾小館（虛構）位於臺北市信義區，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M002",
+      "name": "青葉定食屋",
+      "branch": "東區店",
+      "category": "food",
+      "city": "新竹市",
+      "district": "東區",
+      "address": "新竹市東區福利示範路120號",
+      "phone": "03-0000-4870",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m002",
+      "description": "青葉定食屋（虛構）位於新竹市東區，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "新竹市"
+      ]
+    },
+    {
+      "merchant_id": "M003",
+      "name": "港邊海鮮食堂",
+      "branch": "花蓮市店",
+      "category": "food",
+      "city": "花蓮縣",
+      "district": "花蓮市",
+      "address": "花蓮縣花蓮市福利示範路136號",
+      "phone": "03-0000-9246",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m003",
+      "description": "港邊海鮮食堂（虛構）位於花蓮縣花蓮市，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "花蓮縣"
+      ]
+    },
+    {
+      "merchant_id": "M004",
+      "name": "山城牛肉麵",
+      "branch": "中壢區店",
+      "category": "food",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區福利示範路55號",
+      "phone": "03-0000-3442",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m004",
+      "description": "山城牛肉麵（虛構）位於桃園市中壢區，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M005",
+      "name": "晴川素食坊",
+      "branch": "礁溪鄉店",
+      "category": "food",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "address": "宜蘭縣礁溪鄉福利示範路10號",
+      "phone": "03-0000-7424",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m005",
+      "description": "晴川素食坊（虛構）位於宜蘭縣礁溪鄉，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "宜蘭縣"
+      ]
+    },
+    {
+      "merchant_id": "M006",
+      "name": "好伙伴便當",
+      "branch": "桃園區店",
+      "category": "food",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路96號",
+      "phone": "03-0000-2191",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m006",
+      "description": "好伙伴便當（虛構）位於桃園市桃園區，提供內用與外帶的員工專屬福利。",
+      "tags": [
+        "聚餐",
+        "午餐",
+        "外帶",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M007",
+      "name": "晨曦咖啡實驗所",
+      "branch": "東區店",
+      "category": "cafe",
+      "city": "新竹市",
+      "district": "東區",
+      "address": "新竹市東區福利示範路298號",
+      "phone": "03-0000-7667",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m007",
+      "description": "晨曦咖啡實驗所（虛構）位於新竹市東區，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "新竹市"
+      ]
+    },
+    {
+      "merchant_id": "M008",
+      "name": "木匠烘焙坊",
+      "branch": "花蓮市店",
+      "category": "cafe",
+      "city": "花蓮縣",
+      "district": "花蓮市",
+      "address": "花蓮縣花蓮市福利示範路76號",
+      "phone": "03-0000-9646",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m008",
+      "description": "木匠烘焙坊（虛構）位於花蓮縣花蓮市，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "花蓮縣"
+      ]
+    },
+    {
+      "merchant_id": "M009",
+      "name": "雲朵甜點室",
+      "branch": "中壢區店",
+      "category": "cafe",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區福利示範路1號",
+      "phone": "03-0000-1583",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m009",
+      "description": "雲朵甜點室（虛構）位於桃園市中壢區，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M010",
+      "name": "午後豆行",
+      "branch": "礁溪鄉店",
+      "category": "cafe",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "address": "宜蘭縣礁溪鄉福利示範路37號",
+      "phone": "03-0000-4633",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m010",
+      "description": "午後豆行（虛構）位於宜蘭縣礁溪鄉，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "宜蘭縣"
+      ]
+    },
+    {
+      "merchant_id": "M011",
+      "name": "麥香手作麵包",
+      "branch": "桃園區店",
+      "category": "cafe",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路152號",
+      "phone": "03-0000-3366",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m011",
+      "description": "麥香手作麵包（虛構）位於桃園市桃園區，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M012",
+      "name": "綠意茶飲研究室",
+      "branch": "苓雅區店",
+      "category": "cafe",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路255號",
+      "phone": "07-0000-8188",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m012",
+      "description": "綠意茶飲研究室（虛構）位於高雄市苓雅區，提供門市現場消費的員工專屬福利。",
+      "tags": [
+        "下午茶",
+        "甜點",
+        "咖啡",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M013",
+      "name": "動力健身俱樂部",
+      "branch": "花蓮市店",
+      "category": "fitness",
+      "city": "花蓮縣",
+      "district": "花蓮市",
+      "address": "花蓮縣花蓮市福利示範路142號",
+      "phone": "03-0000-5613",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m013",
+      "description": "動力健身俱樂部（虛構）位於花蓮縣花蓮市，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "花蓮縣"
+      ]
+    },
+    {
+      "merchant_id": "M014",
+      "name": "森呼吸瑜珈",
+      "branch": "中壢區店",
+      "category": "fitness",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區福利示範路198號",
+      "phone": "03-0000-7848",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m014",
+      "description": "森呼吸瑜珈（虛構）位於桃園市中壢區，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M015",
+      "name": "浪花游泳學苑",
+      "branch": "礁溪鄉店",
+      "category": "fitness",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "address": "宜蘭縣礁溪鄉福利示範路89號",
+      "phone": "03-0000-3843",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m015",
+      "description": "浪花游泳學苑（虛構）位於宜蘭縣礁溪鄉，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "宜蘭縣"
+      ]
+    },
+    {
+      "merchant_id": "M016",
+      "name": "攀岩實驗室",
+      "branch": "桃園區店",
+      "category": "fitness",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路284號",
+      "phone": "03-0000-2542",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m016",
+      "description": "攀岩實驗室（虛構）位於桃園市桃園區，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M017",
+      "name": "單車驛站",
+      "branch": "苓雅區店",
+      "category": "fitness",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路212號",
+      "phone": "07-0000-5498",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m017",
+      "description": "單車驛站（虛構）位於高雄市苓雅區，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M018",
+      "name": "羽球運動館",
+      "branch": "新店區店",
+      "category": "fitness",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路284號",
+      "phone": "02-0000-8334",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m018",
+      "description": "羽球運動館（虛構）位於新北市新店區，提供課程與會籍的員工專屬福利。",
+      "tags": [
+        "健身",
+        "課程",
+        "健康",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M019",
+      "name": "海岸線度假旅店",
+      "branch": "中壢區店",
+      "category": "travel",
+      "city": "桃園市",
+      "district": "中壢區",
+      "address": "桃園市中壢區福利示範路80號",
+      "phone": "03-0000-1593",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m019",
+      "description": "海岸線度假旅店（虛構）位於桃園市中壢區，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M020",
+      "name": "山嵐溫泉會館",
+      "branch": "礁溪鄉店",
+      "category": "travel",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "address": "宜蘭縣礁溪鄉福利示範路115號",
+      "phone": "03-0000-1891",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m020",
+      "description": "山嵐溫泉會館（虛構）位於宜蘭縣礁溪鄉，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "宜蘭縣"
+      ]
+    },
+    {
+      "merchant_id": "M021",
+      "name": "城市漫遊商旅",
+      "branch": "桃園區店",
+      "category": "travel",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路160號",
+      "phone": "03-0000-7033",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m021",
+      "description": "城市漫遊商旅（虛構）位於桃園市桃園區，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M022",
+      "name": "星空露營區",
+      "branch": "苓雅區店",
+      "category": "travel",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路259號",
+      "phone": "07-0000-3999",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m022",
+      "description": "星空露營區（虛構）位於高雄市苓雅區，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M023",
+      "name": "島嶼旅行社",
+      "branch": "新店區店",
+      "category": "travel",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路93號",
+      "phone": "02-0000-3002",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m023",
+      "description": "島嶼旅行社（虛構）位於新北市新店區，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M024",
+      "name": "老街時光民宿",
+      "branch": "前鎮區店",
+      "category": "travel",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路294號",
+      "phone": "07-0000-2795",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m024",
+      "description": "老街時光民宿（虛構）位於高雄市前鎮區，提供平日住宿與行程的員工專屬福利。",
+      "tags": [
+        "住宿",
+        "旅遊",
+        "假期",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M025",
+      "name": "安心牙醫診所",
+      "branch": "礁溪鄉店",
+      "category": "health",
+      "city": "宜蘭縣",
+      "district": "礁溪鄉",
+      "address": "宜蘭縣礁溪鄉福利示範路30號",
+      "phone": "03-0000-2386",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m025",
+      "description": "安心牙醫診所（虛構）位於宜蘭縣礁溪鄉，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "宜蘭縣"
+      ]
+    },
+    {
+      "merchant_id": "M026",
+      "name": "明亮眼鏡行",
+      "branch": "桃園區店",
+      "category": "health",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路51號",
+      "phone": "03-0000-2051",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m026",
+      "description": "明亮眼鏡行（虛構）位於桃園市桃園區，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M027",
+      "name": "康健物理治療所",
+      "branch": "苓雅區店",
+      "category": "health",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路109號",
+      "phone": "07-0000-1928",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m027",
+      "description": "康健物理治療所（虛構）位於高雄市苓雅區，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M028",
+      "name": "好眠寢具館",
+      "branch": "新店區店",
+      "category": "health",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路97號",
+      "phone": "02-0000-5446",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m028",
+      "description": "好眠寢具館（虛構）位於新北市新店區，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M029",
+      "name": "青松中醫診所",
+      "branch": "前鎮區店",
+      "category": "health",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路193號",
+      "phone": "07-0000-8139",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m029",
+      "description": "青松中醫診所（虛構）位於高雄市前鎮區，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M030",
+      "name": "樂活健檢中心",
+      "branch": "板橋區店",
+      "category": "health",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路1號",
+      "phone": "02-0000-4932",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m030",
+      "description": "樂活健檢中心（虛構）位於新北市板橋區，提供自費項目的員工專屬福利。",
+      "tags": [
+        "健康",
+        "檢查",
+        "保健",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M031",
+      "name": "小樹親子館",
+      "branch": "桃園區店",
+      "category": "family",
+      "city": "桃園市",
+      "district": "桃園區",
+      "address": "桃園市桃園區福利示範路261號",
+      "phone": "03-0000-9434",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m031",
+      "description": "小樹親子館（虛構）位於桃園市桃園區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "桃園市"
+      ]
+    },
+    {
+      "merchant_id": "M032",
+      "name": "彩虹美語學苑",
+      "branch": "苓雅區店",
+      "category": "family",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路144號",
+      "phone": "07-0000-8036",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m032",
+      "description": "彩虹美語學苑（虛構）位於高雄市苓雅區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M033",
+      "name": "積木科學教室",
+      "branch": "新店區店",
+      "category": "family",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路120號",
+      "phone": "02-0000-3189",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m033",
+      "description": "積木科學教室（虛構）位於新北市新店區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M034",
+      "name": "童趣才藝中心",
+      "branch": "前鎮區店",
+      "category": "family",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路28號",
+      "phone": "07-0000-3037",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m034",
+      "description": "童趣才藝中心（虛構）位於高雄市前鎮區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M035",
+      "name": "繪本森林書屋",
+      "branch": "板橋區店",
+      "category": "family",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路239號",
+      "phone": "02-0000-7338",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m035",
+      "description": "繪本森林書屋（虛構）位於新北市板橋區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M036",
+      "name": "小小廚師烹飪教室",
+      "branch": "中西區店",
+      "category": "family",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區福利示範路201號",
+      "phone": "06-0000-7655",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m036",
+      "description": "小小廚師烹飪教室（虛構）位於臺南市中西區，提供課程與門票的員工專屬福利。",
+      "tags": [
+        "親子",
+        "課程",
+        "兒童",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M037",
+      "name": "髮絲工作室",
+      "branch": "苓雅區店",
+      "category": "beauty",
+      "city": "高雄市",
+      "district": "苓雅區",
+      "address": "高雄市苓雅區福利示範路281號",
+      "phone": "07-0000-9141",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m037",
+      "description": "髮絲工作室（虛構）位於高雄市苓雅區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M038",
+      "name": "清顏美容坊",
+      "branch": "新店區店",
+      "category": "beauty",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路48號",
+      "phone": "02-0000-9629",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m038",
+      "description": "清顏美容坊（虛構）位於新北市新店區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M039",
+      "name": "指尖藝術美甲",
+      "branch": "前鎮區店",
+      "category": "beauty",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路45號",
+      "phone": "07-0000-3616",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m039",
+      "description": "指尖藝術美甲（虛構）位於高雄市前鎮區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M040",
+      "name": "舒壓按摩會館",
+      "branch": "板橋區店",
+      "category": "beauty",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路176號",
+      "phone": "02-0000-7673",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m040",
+      "description": "舒壓按摩會館（虛構）位於新北市板橋區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M041",
+      "name": "型男理髮廳",
+      "branch": "中西區店",
+      "category": "beauty",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區福利示範路279號",
+      "phone": "06-0000-7960",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m041",
+      "description": "型男理髮廳（虛構）位於臺南市中西區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M042",
+      "name": "香氛精油小舖",
+      "branch": "內湖區店",
+      "category": "beauty",
+      "city": "臺北市",
+      "district": "內湖區",
+      "address": "臺北市內湖區福利示範路79號",
+      "phone": "02-0000-8524",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m042",
+      "description": "香氛精油小舖（虛構）位於臺北市內湖區，提供門市服務項目的員工專屬福利。",
+      "tags": [
+        "美髮",
+        "保養",
+        "放鬆",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M043",
+      "name": "數位生活館",
+      "branch": "新店區店",
+      "category": "tech",
+      "city": "新北市",
+      "district": "新店區",
+      "address": "新北市新店區福利示範路265號",
+      "phone": "02-0000-1914",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m043",
+      "description": "數位生活館（虛構）位於新北市新店區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M044",
+      "name": "快修手機站",
+      "branch": "前鎮區店",
+      "category": "tech",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路217號",
+      "phone": "07-0000-2089",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m044",
+      "description": "快修手機站（虛構）位於高雄市前鎮區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M045",
+      "name": "智慧家電廣場",
+      "branch": "板橋區店",
+      "category": "tech",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路168號",
+      "phone": "02-0000-2761",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m045",
+      "description": "智慧家電廣場（虛構）位於新北市板橋區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M046",
+      "name": "影音設備行",
+      "branch": "中西區店",
+      "category": "tech",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區福利示範路224號",
+      "phone": "06-0000-7895",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m046",
+      "description": "影音設備行（虛構）位於臺南市中西區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M047",
+      "name": "電腦達人工坊",
+      "branch": "內湖區店",
+      "category": "tech",
+      "city": "臺北市",
+      "district": "內湖區",
+      "address": "臺北市內湖區福利示範路70號",
+      "phone": "02-0000-6643",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m047",
+      "description": "電腦達人工坊（虛構）位於臺北市內湖區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M048",
+      "name": "光點攝影器材",
+      "branch": "東區店",
+      "category": "tech",
+      "city": "臺南市",
+      "district": "東區",
+      "address": "臺南市東區福利示範路268號",
+      "phone": "06-0000-5265",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m048",
+      "description": "光點攝影器材（虛構）位於臺南市東區，提供門市商品與維修的員工專屬福利。",
+      "tags": [
+        "3C",
+        "維修",
+        "家電",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M049",
+      "name": "好物生活百貨",
+      "branch": "前鎮區店",
+      "category": "life",
+      "city": "高雄市",
+      "district": "前鎮區",
+      "address": "高雄市前鎮區福利示範路163號",
+      "phone": "07-0000-3795",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m049",
+      "description": "好物生活百貨（虛構）位於高雄市前鎮區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "高雄市"
+      ]
+    },
+    {
+      "merchant_id": "M050",
+      "name": "綠手指花藝",
+      "branch": "板橋區店",
+      "category": "life",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路250號",
+      "phone": "02-0000-4054",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m050",
+      "description": "綠手指花藝（虛構）位於新北市板橋區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M051",
+      "name": "木作家具行",
+      "branch": "中西區店",
+      "category": "life",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區福利示範路20號",
+      "phone": "06-0000-2547",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m051",
+      "description": "木作家具行（虛構）位於臺南市中西區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M052",
+      "name": "毛孩寵物用品",
+      "branch": "內湖區店",
+      "category": "life",
+      "city": "臺北市",
+      "district": "內湖區",
+      "address": "臺北市內湖區福利示範路101號",
+      "phone": "02-0000-8577",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m052",
+      "description": "毛孩寵物用品（虛構）位於臺北市內湖區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M053",
+      "name": "書香文具店",
+      "branch": "東區店",
+      "category": "life",
+      "city": "臺南市",
+      "district": "東區",
+      "address": "臺南市東區福利示範路255號",
+      "phone": "06-0000-7166",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m053",
+      "description": "書香文具店（虛構）位於臺南市東區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M054",
+      "name": "乾淨洗衣坊",
+      "branch": "中山區店",
+      "category": "life",
+      "city": "臺北市",
+      "district": "中山區",
+      "address": "臺北市中山區福利示範路193號",
+      "phone": "02-0000-7650",
+      "opening_hours": "每日 07:00–22:00",
+      "website": "https://example.com/merchants/m054",
+      "description": "乾淨洗衣坊（虛構）位於臺北市中山區，提供門市商品的員工專屬福利。",
+      "tags": [
+        "生活",
+        "選物",
+        "居家",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M055",
+      "name": "光影電影院",
+      "branch": "板橋區店",
+      "category": "culture",
+      "city": "新北市",
+      "district": "板橋區",
+      "address": "新北市板橋區福利示範路23號",
+      "phone": "02-0000-3980",
+      "opening_hours": "週一至週日 10:00–21:00",
+      "website": "https://example.com/merchants/m055",
+      "description": "光影電影院（虛構）位於新北市板橋區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "新北市"
+      ]
+    },
+    {
+      "merchant_id": "M056",
+      "name": "藍調音樂展演",
+      "branch": "中西區店",
+      "category": "culture",
+      "city": "臺南市",
+      "district": "中西區",
+      "address": "臺南市中西區福利示範路241號",
+      "phone": "06-0000-1870",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m056",
+      "description": "藍調音樂展演（虛構）位於臺南市中西區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M057",
+      "name": "手作陶藝教室",
+      "branch": "內湖區店",
+      "category": "culture",
+      "city": "臺北市",
+      "district": "內湖區",
+      "address": "臺北市內湖區福利示範路9號",
+      "phone": "02-0000-7455",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m057",
+      "description": "手作陶藝教室（虛構）位於臺北市內湖區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M058",
+      "name": "劇場之夜",
+      "branch": "東區店",
+      "category": "culture",
+      "city": "臺南市",
+      "district": "東區",
+      "address": "臺南市東區福利示範路66號",
+      "phone": "06-0000-6420",
+      "opening_hours": "週二至週日 09:00–18:00",
+      "website": "https://example.com/merchants/m058",
+      "description": "劇場之夜（虛構）位於臺南市東區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "臺南市"
+      ]
+    },
+    {
+      "merchant_id": "M059",
+      "name": "桌遊基地",
+      "branch": "中山區店",
+      "category": "culture",
+      "city": "臺北市",
+      "district": "中山區",
+      "address": "臺北市中山區福利示範路72號",
+      "phone": "02-0000-8691",
+      "opening_hours": "週一至週六 10:00–19:00",
+      "website": "https://example.com/merchants/m059",
+      "description": "桌遊基地（虛構）位於臺北市中山區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "臺北市"
+      ]
+    },
+    {
+      "merchant_id": "M060",
+      "name": "星空天文館",
+      "branch": "北區店",
+      "category": "culture",
+      "city": "臺中市",
+      "district": "北區",
+      "address": "臺中市北區福利示範路13號",
+      "phone": "04-0000-3913",
+      "opening_hours": "週一至週五 11:00–20:30",
+      "website": "https://example.com/merchants/m060",
+      "description": "星空天文館（虛構）位於臺中市北區，提供票券與體驗活動的員工專屬福利。",
+      "tags": [
+        "休閒",
+        "展演",
+        "週末",
+        "臺中市"
+      ]
+    }
+  ]
+}

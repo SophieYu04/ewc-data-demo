@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人點數檢視器（僅限本機測試）</title>
+<style>
+body{font-family:"Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;margin:0;background:#f5f7fb;color:#1f2933}
+.wrap{max-width:1000px;margin:0 auto;padding:24px}.warn{background:#fde7e9;color:#a4262c;padding:10px 14px;border-radius:8px}
+.box{background:#fff;border:1px solid #e3e8ef;border-radius:12px;padding:16px;margin-top:16px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap}.kpi{flex:1;min-width:160px;background:#eaf2fb;border-radius:10px;padding:12px}
+.kpi b{display:block;font-size:1.6rem}table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{border-bottom:1px solid #e3e8ef;padding:6px;text-align:left}td.n{text-align:right}.neg{color:#a4262c}.pos{color:#107c41}
+</style></head>
+<body><div class="wrap">
+<h1>個人點數檢視器</h1>
+<p class="warn">⚠️ 本頁僅供本機測試，<strong>不會部署</strong>到公開網站。請選擇專案中的 <code>data/private/employees.json</code>，資料只在瀏覽器內讀取，不會上傳。</p>
+<div class="box"><input type="file" id="file" accept=".json"> <select id="emp" disabled></select></div>
+<div id="out"></div>
+</div>
+<script>
+var data = [];
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function fmt(n){return Number(n).toLocaleString("zh-TW");}
+document.getElementById("file").addEventListener("change", function (ev) {
+  var f = ev.target.files[0]; if (!f) return;
+  f.text().then(function (t) {
+    data = JSON.parse(t).employees || [];
+    var sel = document.getElementById("emp");
+    sel.innerHTML = data.map(function (e, i) { return '<option value="' + i + '">' + esc(e.employee_id + " " + e.name + "（" + e.department + "）") + "</option>"; }).join("");
+    sel.disabled = false; show(0);
+  });
+});
+document.getElementById("emp").addEventListener("change", function (ev) { show(+ev.target.value); });
+function show(i) {
+  var e = data[i]; if (!e) return;
+  var lots = e.lots.map(function (l) { return "<tr><td>" + esc(l.lot_id) + "</td><td>" + esc(l.source) + "</td><td>" + l.granted_on + "</td><td>" + l.expires_on + "</td><td class=n>" + fmt(l.granted_points) + "</td><td class=n>" + fmt(l.used_points) + "</td><td class=n>" + fmt(l.expired_points) + "</td><td class=n>" + fmt(l.remaining_points) + "</td><td>" + l.status + "</td></tr>"; }).join("");
+  var tx = e.transactions.slice().reverse().map(function (t) { return "<tr><td>" + t.date + "</td><td>" + t.type + "</td><td>" + esc(t.description) + "</td><td>" + esc(t.merchant_id) + "</td><td class='n " + (t.points < 0 ? "neg" : "pos") + "'>" + fmt(t.points) + "</td><td class=n>" + fmt(t.balance_after) + "</td></tr>"; }).join("");
+  document.getElementById("out").innerHTML =
+    '<div class="box kpis"><div class="kpi">目前點數<b>' + fmt(e.points_balance) + '</b></div><div class="kpi">30 天內到期<b>' + fmt(e.points_expiring_30d) +
+    '</b></div><div class="kpi">最近到期日<b>' + (e.next_expiry_date || "—") + "</b>" + fmt(e.next_expiry_points) + " 點</div></div>" +
+    '<div class="box"><h2>點數批次與到期日</h2><table><tr><th>批次</th><th>來源</th><th>發放日</th><th>到期日</th><th>發放</th><th>已用</th><th>失效</th><th>剩餘</th><th>狀態</th></tr>' + lots + "</table></div>" +
+    '<div class="box"><h2>交易紀錄</h2><table><tr><th>日期</th><th>類型</th><th>說明</th><th>商店</th><th>點數</th><th>餘額</th></tr>' + tx + "</table></div>";
+}
+</script></body></html>

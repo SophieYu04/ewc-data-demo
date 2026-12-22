@@ -1,0 +1,53 @@
+# 部署到 GitHub Pages
+# 1) Repo → Settings → Pages → Source 選「GitHub Actions」
+# 2) 推送到 main 即自動部署（若 Repository variable DEPLOY_TARGET=azure 則略過）
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: vars.DEPLOY_TARGET != 'azure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Generate test data (deterministic)
+        run: python scripts/generate_data.py
+      - name: Build site (public data only)
+        run: python scripts/build_site.py
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Check public / private separation
+        run: python scripts/check_separation.py
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
